@@ -2,15 +2,14 @@
   "schema_version": 2,
   "generated_at": "2026-11-25",
   "label": "THE_TURTLE_CODE",
-  "record_count": 361,
-  "processing_note": "2026-11-28: Manual E2E immediate publication of API integration article. Confirmed Zernio published, GitHub artifacts, Gmail archived and labeled. Remaining backlog preserved.",
+  "record_count": 362,
+  "processing_note": "Recovery of Spring Boot Kubernetes: published and verified remote PDF bytes; source email reconciled.",
   "records": [
     {
       "subject": "The 90% Backend Engineer: Mastering API Integrations Beyond the Happy Path",
       "received_at": "2026-11-25T17:55:00+00:00",
       "status": "published",
       "gmail_id_sha256": "139b626ca95683bc122c3db7ae98a69659af68a47f00adb09e5c0fb0480efde6",
-      "gmail_id": "1a213d8c05b30eb2",
       "slug": "api-integration-unknown-outcomes",
       "zernio_post_id": "6b0a46117d14a57f9a6a9c98",
       "published_at": "2026-11-28T03:10:18.817Z",
@@ -2153,7 +2152,6 @@
       "status": "published",
       "gmail_id_sha256": "0d44dde18e67cdb9e7b12d74eddcde15193bfb038b347579eea0d3a0cabe615b",
       "slug": "streaming-large-csv-java-bounded-memory",
-      "gmail_id": "1a2172307ac453c1",
       "zernio_post_id": "6b0a4132fd1317364f058fa5",
       "published_at": "2026-11-28T02:49:31.496Z",
       "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532274445151858688/",
@@ -2201,7 +2199,21 @@
       "received_at": "2026-11-01T08:10:00",
       "status": "collected",
       "gmail_id_sha256": "feaec9b25715112774e6cfd65c4f2d325fdffed8ed64f6e3e113dfa42e16530d"
+    },
+    {
+      "gmail_id_sha256": "7ce318e35b24173a2b575d37701a802cab1bf2d84015ffda42aa6053eb79ef91",
+      "subject": "6 Things That Work on Localhost but Break When You Deploy Spring Boot to Kubernetes",
+      "received_at": "2026-11-27T18:30:00",
+      "status": "published",
+      "slug": "spring-boot-kubernetes",
+      "zernio_post_id": "6b0b1d78678df063683ce085",
+      "published_at": "2026-11-28T18:29:20.190Z",
+      "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532510956019458051/",
+      "github_dir": "https://github.com/jether2011/technical-documents-for-carrousel/tree/main/posts/spring-boot-kubernetes",
+      "pdf_url": "https://raw.githubusercontent.com/jether2011/technical-documents-for-carrousel/main/posts/spring-boot-kubernetes/carousel.pdf",
+      "gmail_label_verified": true,
+      "gmail_archived_verified": true
     }
   ],
-  "last_updated": "2026-11-25"
+  "last_updated": "2026-11-28"
 }
