@@ -1,0 +1,31 @@
+{
+  "status": "SUCCESS",
+  "scope": "Incident recovery, not full daily inbox/backlog test",
+  "publishedAt": "2026-11-28T15:29:20.190-03:00",
+  "slug": "spring-boot-kubernetes",
+  "postId": "6b0b1d78678df063683ce085",
+  "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532510956019458051/",
+  "pdf": {
+    "bytes": 143351,
+    "sha256": "177c516a277108cd7f5757d2eaed6fa47c76e084c744e0df03b87aed8d0e4946",
+    "gitBlob": "2405e74299eb9aca41da2549938cba364d17b15b",
+    "commit": "aefb299ac9c6c81c3a99a27bca1b0814da9005c5",
+    "pages": 8,
+    "base64ReadbackEqual": true,
+    "visualReview": true
+  },
+  "article": {
+    "commit": "d814b85dd9b6b382d3dd936d6296e7de36f458e1",
+    "readback": true
+  },
+  "catalog": {
+    "commit": "580a3091c09a32a8ef04a76669d3ebd6cb1b81ff",
+    "readback": true,
+    "sourceHash": "7ce318e35b24173a2b575d37701a802cab1bf2d84015ffda42aa6053eb79ef91"
+  },
+  "gmail": {
+    "sourceLabelVerified": true,
+    "sourceArchivedVerified": true
+  },
+  "langfuse": "not configured"
+}
