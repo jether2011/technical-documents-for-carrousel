@@ -1,7 +1,7 @@
 {
-  "status": "BLOCKED",
+  "status": "INCOMPLETE",
   "slot": "2026-11-28T18:00:00-03:00",
-  "reason": "Configured pipeline daily cap: two published posts on local date; no provider quota error observed",
+  "reason": "Previous daily-cap conclusion incorrect: 02:49 UTC belongs to Nov 27 in Sao Paulo; daily cap subsequently removed.",
   "zernio": {
     "health": "healthy",
     "canPost": true,
