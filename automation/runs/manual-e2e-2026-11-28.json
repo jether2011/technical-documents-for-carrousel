@@ -1,0 +1,24 @@
+{
+  "status": "BLOCKED",
+  "slot": "2026-11-28T18:00:00-03:00",
+  "reason": "Configured pipeline daily cap: two published posts on local date; no provider quota error observed",
+  "zernio": {
+    "health": "healthy",
+    "canPost": true,
+    "publishedIds": [
+      "6b0a46117d14a57f9a6a9c98",
+      "6b0a4132fd1317364f058fa5"
+    ]
+  },
+  "gmail": {
+    "inboxMatches": 7,
+    "genuine": 6,
+    "digest": 1,
+    "labeledInbox": 0,
+    "archived": 0
+  },
+  "design": "design/reference-carousel-v3.md",
+  "lastCheckpoint": "PREFLIGHT_VALIDATED",
+  "langfuse": "not configured",
+  "artifactValidation": "not executed"
+}
