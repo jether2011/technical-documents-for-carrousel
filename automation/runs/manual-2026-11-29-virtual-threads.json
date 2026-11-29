@@ -1,6 +1,6 @@
 {
-  "status": "AWAITING_PUBLICATION_CONFIRMATION",
-  "lastCheckpoint": "GITHUB_COMMITTED",
+  "status": "SUCCESS",
+  "lastCheckpoint": "PUBLICATION_AND_CATALOG_VERIFIED",
   "mode": "explicit manual immediate publication",
   "slug": "java-virtual-threads-bulkheads",
   "pdf": {
@@ -19,7 +19,9 @@
   },
   "catalog": {
     "commit": "bcd444a1e2b53b64546370001b7039ae05163159",
-    "records": 371
+    "records": 371,
+    "publicationCommit": "5693bee22a23cc790f277e9048932c89d26283b8",
+    "readback": true
   },
   "gmail": {
     "newGenuine": 9,
@@ -30,7 +32,11 @@
   },
   "langfuse": "not configured",
   "zernio": {
-    "duplicateCount": 0,
-    "status": "not published"
-  }
+    "status": "published",
+    "postId": "6b0c468b6492b34e48b7a60f",
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532829940803710976/",
+    "publishedAt": "2026-11-29T12:36:52.055-03:00",
+    "duplicateCount": 0
+  },
+  "scope": "Manual publication of prepared article; full historical backlog reconciliation and tracing not complete"
 }
