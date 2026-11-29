@@ -1,0 +1,36 @@
+{
+  "status": "AWAITING_PUBLICATION_CONFIRMATION",
+  "lastCheckpoint": "GITHUB_COMMITTED",
+  "mode": "explicit manual immediate publication",
+  "slug": "java-virtual-threads-bulkheads",
+  "pdf": {
+    "bytes": 195287,
+    "pages": 8,
+    "sha256": "5c559589895c67ba64241ddae2721dc1990d936faf0871137a7927af0424bdcb",
+    "gitBlob": "8264eb3a32043305826ae7db20e73fc31c2ef918",
+    "commit": "685e1c06d3a807a25343daf8e2bd7796c7ef53e0",
+    "readbackEqual": true,
+    "visualReview": true
+  },
+  "article": {
+    "commit": "122ddd55f8b80f479c7ba77d90d31a342245e21e",
+    "readbackEqual": true,
+    "java21Test": "Peak=20, rejected=180, permits=20"
+  },
+  "catalog": {
+    "commit": "bcd444a1e2b53b64546370001b7039ae05163159",
+    "records": 371
+  },
+  "gmail": {
+    "newGenuine": 9,
+    "archived": 9,
+    "labeledInbox": 0,
+    "unlabeledInboxMatches": 2,
+    "labelTotal": 384
+  },
+  "langfuse": "not configured",
+  "zernio": {
+    "duplicateCount": 0,
+    "status": "not published"
+  }
+}
