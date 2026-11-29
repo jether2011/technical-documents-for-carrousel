@@ -3,7 +3,7 @@
   "generated_at": "2026-11-25",
   "label": "THE_TURTLE_CODE",
   "record_count": 371,
-  "processing_note": "Manual run: newsletter discovery and prepared virtual-thread article; publication not yet confirmed.",
+  "processing_note": "Manual publication verified in Zernio; prepared virtual threads article reconciled.",
   "records": [
     {
       "subject": "The 90% Backend Engineer: Mastering API Integrations Beyond the Happy Path",
@@ -2224,10 +2224,15 @@
       "gmail_id_sha256": "1148488b5b36dd44c59f6901e0c2e80e3675e4d35baea8fe553ccca616b786d1",
       "subject": "11 Java Multithreading Interview Questions That Most Developers Answer Incorrectly",
       "received_at": "2026-11-28T18:35:00",
-      "status": "prepared",
+      "status": "published",
       "slug": "java-virtual-threads-bulkheads",
       "github_dir": "https://github.com/jether2011/technical-documents-for-carrousel/tree/main/posts/java-virtual-threads-bulkheads",
-      "pdf_url": "https://raw.githubusercontent.com/jether2011/technical-documents-for-carrousel/main/posts/java-virtual-threads-bulkheads/carousel.pdf"
+      "pdf_url": "https://raw.githubusercontent.com/jether2011/technical-documents-for-carrousel/main/posts/java-virtual-threads-bulkheads/carousel.pdf",
+      "zernio_post_id": "6b0c468b6492b34e48b7a60f",
+      "published_at": "2026-11-29T15:36:52.055Z",
+      "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532829940803710976/",
+      "gmail_label_verified": true,
+      "gmail_archived_verified": true
     },
     {
       "gmail_id_sha256": "ca9312c2573915ca7b4acf5948c8c17989bbc6b8c0c0d8bece2b4b4e99699fa8",
