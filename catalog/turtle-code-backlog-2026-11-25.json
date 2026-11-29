@@ -2,8 +2,8 @@
   "schema_version": 2,
   "generated_at": "2026-11-25",
   "label": "THE_TURTLE_CODE",
-  "record_count": 362,
-  "processing_note": "Recovery of Spring Boot Kubernetes: published and verified remote PDF bytes; source email reconciled.",
+  "record_count": 371,
+  "processing_note": "Manual run: newsletter discovery and prepared virtual-thread article; publication not yet confirmed.",
   "records": [
     {
       "subject": "The 90% Backend Engineer: Mastering API Integrations Beyond the Happy Path",
@@ -2213,7 +2213,64 @@
       "pdf_url": "https://raw.githubusercontent.com/jether2011/technical-documents-for-carrousel/main/posts/spring-boot-kubernetes/carousel.pdf",
       "gmail_label_verified": true,
       "gmail_archived_verified": true
+    },
+    {
+      "gmail_id_sha256": "e1094a6742215ae025081a6a4759952e5fb39322db2806aaf1a14e4fed81e495",
+      "subject": "11 Spring Boot Internals Every Java Developer Should Understand Before Their Next Interview",
+      "received_at": "2026-11-28T18:35:00",
+      "status": "collected"
+    },
+    {
+      "gmail_id_sha256": "1148488b5b36dd44c59f6901e0c2e80e3675e4d35baea8fe553ccca616b786d1",
+      "subject": "11 Java Multithreading Interview Questions That Most Developers Answer Incorrectly",
+      "received_at": "2026-11-28T18:35:00",
+      "status": "prepared",
+      "slug": "java-virtual-threads-bulkheads",
+      "github_dir": "https://github.com/jether2011/technical-documents-for-carrousel/tree/main/posts/java-virtual-threads-bulkheads",
+      "pdf_url": "https://raw.githubusercontent.com/jether2011/technical-documents-for-carrousel/main/posts/java-virtual-threads-bulkheads/carousel.pdf"
+    },
+    {
+      "gmail_id_sha256": "ca9312c2573915ca7b4acf5948c8c17989bbc6b8c0c0d8bece2b4b4e99699fa8",
+      "subject": "11 Hibernate Interview Questions You Cannot Answer Without Understanding the Persistence Context",
+      "received_at": "2026-11-28T18:35:00",
+      "status": "collected"
+    },
+    {
+      "gmail_id_sha256": "d43cb21123d1abc6a12178ec829fb526be5ba49506a8a3e0854834f4c2b55938",
+      "subject": "11 Java Streams Coding Problems Every Backend Developer Should Solve Before an Interview",
+      "received_at": "2026-11-28T18:20:00",
+      "status": "collected"
+    },
+    {
+      "gmail_id_sha256": "c1b905c1b9274a4ab81c3e0e1d6340d0062f79950c3dad4f67245c45f4283ade",
+      "subject": "11 REST API Interview Questions That Separate Junior Developers From Experienced Backend Engineers",
+      "received_at": "2026-11-28T18:20:00",
+      "status": "collected"
+    },
+    {
+      "gmail_id_sha256": "a7736b8ef2c6bc965ccad4dfb9b17453acdb60b85a2b7dc37feb1bcc3c608d71",
+      "subject": "11 Production Debugging Skills Every Java Developer Should Know Before Their Next Interview",
+      "received_at": "2026-11-28T18:15:00",
+      "status": "collected"
+    },
+    {
+      "gmail_id_sha256": "e73ad221276f6a734b05c7740febece4e7fa9524a9ba8520ca79b3b59856dd08",
+      "subject": "11 Spring Boot Interview Questions You Should Be Able to Answer After 3 Years of Experience",
+      "received_at": "2026-11-28T17:00:00",
+      "status": "collected"
+    },
+    {
+      "gmail_id_sha256": "b68bd715627f1e30ca2a52ac82ae0ae80295713585d2283b802fb137e247b992",
+      "subject": "11 Java Interview Questions That Look Simple Until You Try to Answer Them",
+      "received_at": "2026-11-28T17:00:00",
+      "status": "collected"
+    },
+    {
+      "gmail_id_sha256": "a338ff7d774608a5ed334ed9a085c67521d110b9637977f9309aa7e2fa18348c",
+      "subject": "11 Real-World Backend Interview Scenarios Every Java Developer Should Prepare For",
+      "received_at": "2026-11-28T17:00:00",
+      "status": "collected"
     }
   ],
-  "last_updated": "2026-11-28"
+  "last_updated": "2026-11-29"
 }
