@@ -3,7 +3,7 @@
   "generated_at": "2026-11-25",
   "label": "THE_TURTLE_CODE",
   "record_count": 371,
-  "processing_note": "Manual publication verified in Zernio; prepared virtual threads article reconciled.",
+  "processing_note": "2026-11-30 Sao Paulo: immediate manual publication of secrets rotation article; confirmed GitHub artifacts and Zernio published state. Source Gmail message marked and archived; recurring schedule unchanged.",
   "records": [
     {
       "subject": "The 90% Backend Engineer: Mastering API Integrations Beyond the Happy Path",
@@ -32,8 +32,18 @@
     {
       "subject": "One Button to Rotate Every Secret: Building an Organization-Wide Secrets Management and Rotation…",
       "received_at": "2026-11-25T17:50:00+00:00",
-      "status": "collected",
-      "gmail_id_sha256": "13fadfeaede20f11b8265f4469269fca46769fd5c482fd14b0f68f39dec988bf"
+      "status": "published",
+      "gmail_id_sha256": "13fadfeaede20f11b8265f4469269fca46769fd5c482fd14b0f68f39dec988bf",
+      "gmail_id": "1a213d42b0980ef6",
+      "slug": "secrets-rotation-is-a-distributed-systems-problem",
+      "source_url": "https://medium.com/p/f1776ae3578b",
+      "zernio_post_id": "6b0e115566e72ae310c1de7a",
+      "published_at": "2026-12-01T00:14:25.687Z",
+      "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533322576475873280/",
+      "github_dir": "https://github.com/jether2011/technical-documents-for-carrousel/tree/main/posts/secrets-rotation-is-a-distributed-systems-problem",
+      "pdf_url": "https://raw.githubusercontent.com/jether2011/technical-documents-for-carrousel/main/posts/secrets-rotation-is-a-distributed-systems-problem/carousel.pdf",
+      "gmail_label_verified": true,
+      "gmail_archived_verified": true
     },
     {
       "subject": "The SQL Was Fast in psql but the Java Endpoint Was Slow",
