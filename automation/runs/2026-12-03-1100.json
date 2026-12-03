@@ -1,0 +1,11 @@
+{
+  "slot": "2026-12-03T18:00:00-03:00",
+  "status": "PARTIAL",
+  "checkpoint": "SLOT_OCCUPIED",
+  "zernio_post_id": "6b100cc8feed035c685a7838",
+  "gmail_candidates": 415,
+  "gmail_inbox_candidates": 31,
+  "gmail_pages": 5,
+  "gmail_validation": "pending",
+  "new_posts": 0
+}
