@@ -1,0 +1,18 @@
+{
+  "slot": "2026-12-15T08:45:00-03:00",
+  "status": "PARTIAL",
+  "checkpoint": "PREFLIGHT_VALIDATED",
+  "gmail": {
+    "broad_candidates": 448,
+    "inbox_unlabeled_candidates": 64,
+    "inbox_labeled": 0
+  },
+  "zernio": {
+    "scheduled": 2,
+    "published": 34,
+    "occupied_by": "6b116d4ba554577ce2dd05ce",
+    "media_present": false
+  },
+  "contracts_read": 6,
+  "archive_count": 0
+}
